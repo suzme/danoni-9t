@@ -24,6 +24,8 @@ Dancing☆Onigiri (CW Edition)のjs/cssフォルダに各ファイルを配置�
 |pos9t=9A_0$9A_0|
 |keyCtrl9t=103/0,104/0,105/0,100/0,101/0,102/0,97/0,98/0,99/0$55/0,56/0,57/0,85/0,73/0,79/0,74/0,75/0,76/0|
 |scale9t=1$1|
+|movLock9t=true|
+|initManual9t=true|
 
 |arrowMotion_data=
 0,20,arrow9t,arrow9t-rev
